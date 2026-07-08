@@ -1,0 +1,1287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Envitae Health Group — Healing, served omakase · Alhambra, CA</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23060505'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='19' fill='%23B87333'%3EE%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Chiropractic, acupuncture, and eleven more modalities — composed for your body by one dual-licensed practitioner. Dr. Eric Wong, DC, L.Ac — Alhambra, CA. Call (626) 888-1322.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Cormorant+Infant:wght@400&family=Hanken+Grotesk:wght@300..600&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   ENVITAE HEALTH GROUP — "The Omakase Counter"
+   Sophisticated-noir register · light-first, black cinematic acts
+   ============================================================ */
+:root{
+  --bone:        #F0EBE2;
+  --bone-alt:    #E9E3D8;
+  --lacquer:     #060505;
+  --lacquer-warm:#191512;
+  --ink:         #0B0A08;
+  --ink-soft:    #40392F;
+  --on-dark:     #EDE6DA;
+  --on-dark-hi:  #FFFFFF;
+  --copper:      #B87333;
+  --copper-soft: rgba(184,115,51,0.16);
+  --rule-light:  rgba(11,10,8,0.12);
+  --rule-dark:   rgba(237,230,218,0.16);
+  --serif: "Cormorant Garamond", "Times New Roman", serif;
+  --numeral: "Cormorant Infant", "Cormorant Garamond", serif;
+  --sans: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --gutter: clamp(1.25rem, 5vw, 6rem);
+  --rhythm: clamp(5rem, 12vh, 10rem);
+  --nav-h: 76px;
+}
+*,*::before,*::after{ box-sizing:border-box; margin:0; padding:0; }
+html{ scroll-behavior:auto; }
+body{
+  font-family:var(--sans);
+  font-weight:300;
+  font-size:clamp(1.0625rem, 1.05vw, 1.1875rem);
+  line-height:1.6;
+  color:var(--ink-soft);
+  background:var(--bone);
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{ display:block; max-width:100%; height:auto; }
+a{ color:inherit; }
+ul,ol{ list-style:none; }
+:focus-visible{ outline:2px solid var(--copper); outline-offset:3px; }
+.sr-only{ position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0; }
+
+section{ scroll-margin-top:var(--nav-h); }
+
+/* ---------- shared type ---------- */
+.wrap{ max-width:1200px; margin-inline:auto; padding-inline:var(--gutter); }
+.wrap--narrow{ max-width:1040px; }
+h1,h2,h3{ font-family:var(--serif); font-weight:400; color:var(--ink); }
+h1{ font-size:clamp(2.75rem, 7vw, 7rem); line-height:0.92; letter-spacing:-0.03em; }
+h2{ font-size:clamp(2rem, 4.5vw, 4rem); line-height:0.98; letter-spacing:-0.02em; }
+h3{ font-size:clamp(1.35rem, 2vw, 1.75rem); line-height:1.15; }
+p{ max-width:62ch; }
+em{ font-style:italic; }
+[data-theme="dark"] h1, [data-theme="dark"] h2, [data-theme="dark"] h3{ color:var(--on-dark); }
+
+.eyebrow{
+  font-family:var(--sans); font-size:0.75rem; font-weight:500;
+  letter-spacing:0.18em; text-transform:uppercase;
+  display:flex; align-items:center; gap:0.7em;
+  color:var(--ink-soft);
+}
+.eyebrow .hz{
+  font-family:var(--serif); font-size:1.4em; letter-spacing:0;
+  text-transform:none; color:var(--copper); line-height:1;
+}
+.hz-n{ font-family:var(--serif); font-size:1.25em; line-height:1; letter-spacing:0; }
+[data-theme="dark"] .eyebrow{ color:rgba(237,230,218,0.72); }
+
+.label-caps{
+  font-size:0.75rem; font-weight:500; letter-spacing:0.14em;
+  text-transform:uppercase;
+}
+
+/* word-split masks (built by JS) */
+.sl{ display:inline-block; overflow:hidden; vertical-align:bottom; padding-bottom:0.08em; margin-bottom:-0.08em; }
+.sw{ display:inline-block; will-change:transform; }
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex; align-items:center; gap:0.6em;
+  font-family:var(--sans); font-size:0.8125rem; font-weight:500;
+  letter-spacing:0.12em; text-transform:uppercase; text-decoration:none;
+  padding:1em 1.7em; border:1px solid transparent; border-radius:0;
+  transition:opacity .35s ease;
+  white-space:nowrap;
+}
+.btn:hover{ opacity:0.72; }
+.btn--onlight{ background:var(--ink); color:var(--bone); }
+.btn--ondark{ background:var(--on-dark-hi); color:var(--lacquer); }
+.btn--copper{ background:var(--copper); color:var(--lacquer); font-weight:600; }
+.btn--copper:hover{ opacity:0.85; }
+.ghost-link{
+  font-size:0.8125rem; font-weight:400; letter-spacing:0.12em; text-transform:uppercase;
+  text-decoration:none; border-bottom:1px solid var(--rule-dark);
+  padding-bottom:0.4em; color:var(--on-dark);
+  transition:border-color .35s ease, opacity .35s ease;
+}
+.ghost-link:hover{ border-color:var(--copper); opacity:0.85; }
+.ghost-link .arr{ display:inline-block; transition:transform .35s ease; }
+.ghost-link:hover .arr{ transform:translateY(3px); }
+
+/* ---------- grain ---------- */
+.grain{
+  position:fixed; inset:-2%; z-index:9990; pointer-events:none;
+  opacity:0.05;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+  background-size:180px 180px;
+}
+
+/* ---------- B&W grade ---------- */
+.bw{ filter:grayscale(1) sepia(0.14) contrast(1.05) brightness(0.97); }
+
+/* ============================================================
+   NAV
+   ============================================================ */
+.site-nav{
+  position:fixed; top:0; left:0; right:0; z-index:9000;
+  transition:background-color .5s ease, color .5s ease, box-shadow .5s ease;
+}
+.site-nav .nav-inner{
+  display:flex; align-items:center; justify-content:space-between;
+  gap:1.5rem; height:var(--nav-h);
+  padding-inline:clamp(1.25rem, 4vw, 3.5rem);
+  transition:height .45s ease;
+}
+.site-nav.is-condensed .nav-inner{ height:60px; }
+.site-nav[data-theme="light"]{ color:var(--ink); }
+.site-nav[data-theme="dark"]{ color:var(--on-dark); }
+.site-nav.is-condensed[data-theme="light"]{ background:rgba(240,235,226,0.88); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); box-shadow:0 1px 0 var(--rule-light); }
+.site-nav.is-condensed[data-theme="dark"]{ background:rgba(6,5,5,0.82); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); box-shadow:0 1px 0 var(--rule-dark); }
+
+.wordmark{ display:flex; align-items:baseline; gap:0.7em; text-decoration:none; }
+.wordmark .wm-serif{
+  font-family:var(--serif); font-size:1.35rem; font-weight:500;
+  letter-spacing:0.22em; text-transform:uppercase; line-height:1;
+}
+.wordmark .wm-sub{
+  font-size:11px; font-weight:400; letter-spacing:0.16em; text-transform:uppercase;
+  opacity:0.66;
+}
+.nav-links{ display:flex; gap:clamp(1.2rem, 2.4vw, 2.4rem); }
+.nav-links a{
+  font-size:0.8125rem; font-weight:400; letter-spacing:0.06em;
+  text-decoration:none; position:relative; padding:0.35em 0;
+}
+.nav-links a::after{
+  content:""; position:absolute; left:0; bottom:0; height:1px; width:100%;
+  background:currentColor; transform:scaleX(0); transform-origin:right;
+  transition:transform .4s cubic-bezier(0.16,1,0.3,1);
+}
+.nav-links a:hover::after{ transform:scaleX(1); transform-origin:left; }
+.nav-cta{ padding:0.8em 1.4em; font-size:0.75rem; }
+.site-nav[data-theme="dark"] .nav-cta{ background:var(--on-dark-hi); color:var(--lacquer); }
+.site-nav[data-theme="light"] .nav-cta{ background:var(--ink); color:var(--bone); }
+
+.nav-burger{
+  display:none; background:none; border:0; cursor:pointer;
+  width:44px; height:44px; position:relative; color:inherit;
+}
+.nav-burger span{
+  position:absolute; left:10px; right:10px; height:1.5px; background:currentColor;
+  transition:transform .4s ease, opacity .3s ease;
+}
+.nav-burger span:nth-child(1){ top:17px; }
+.nav-burger span:nth-child(2){ top:26px; }
+html.menu-open .nav-burger span:nth-child(1){ transform:translateY(4.5px) rotate(45deg); }
+html.menu-open .nav-burger span:nth-child(2){ transform:translateY(-4.5px) rotate(-45deg); }
+
+/* mobile overlay */
+.menu-overlay{
+  position:fixed; inset:0; z-index:8900; background:var(--lacquer);
+  display:none; flex-direction:column; justify-content:center;
+  padding-inline:clamp(1.5rem, 8vw, 4rem);
+}
+html.menu-open .menu-overlay{ display:flex; }
+html.menu-open{ overflow:hidden; }
+.menu-overlay nav{ display:flex; flex-direction:column; gap:0.4rem; }
+.menu-overlay a.ov-link{
+  font-family:var(--serif); font-size:clamp(2rem, 9vw, 3.2rem);
+  color:var(--on-dark); text-decoration:none; line-height:1.25;
+  position:relative; width:max-content; padding-right:1.6em;
+}
+.menu-overlay a.ov-link .ov-hz{
+  position:absolute; right:0; top:50%; transform:translateY(-50%);
+  font-size:1.2em; opacity:0.08; color:var(--on-dark);
+}
+.menu-overlay .ov-cta{ margin-top:2.5rem; align-self:flex-start; }
+@media (max-width:1024px){
+  .nav-links{ display:none; }
+  .nav-burger{ display:block; }
+  .site-nav .nav-cta{ display:none; }
+}
+
+/* ============================================================
+   ACT I — HERO 席 SEAT (dark)
+   ============================================================ */
+.hero{
+  position:relative; min-height:100vh; min-height:100svh;
+  background:var(--lacquer); color:var(--on-dark);
+  display:flex; align-items:flex-end; overflow:hidden;
+}
+.hero-bg{ position:absolute; inset:0; overflow:hidden; }
+.hero-bg img{
+  width:100%; height:100%; object-fit:cover; object-position:50% 30%;
+  filter:grayscale(1) sepia(0.16) contrast(1.06) brightness(0.42);
+  transform-origin:50% 40%; will-change:transform;
+}
+.hero-bg::after{
+  content:""; position:absolute; inset:0;
+  background:linear-gradient(180deg, rgba(6,5,5,0.55) 0%, rgba(6,5,5,0.25) 40%, rgba(6,5,5,0.86) 100%);
+}
+.hero-content{
+  position:relative; z-index:2; width:100%;
+  max-width:1040px; margin-inline:auto;
+  padding:calc(var(--nav-h) + 3rem) var(--gutter) clamp(3rem, 8vh, 6rem);
+  display:flex; flex-direction:column; gap:clamp(1.6rem, 3.5vh, 2.6rem);
+}
+.hero h1{ color:var(--on-dark-hi); max-width:11em; }
+.hero h1 em{ color:var(--copper); font-weight:400; }
+.hero-dek{ font-weight:300; color:var(--on-dark); max-width:44ch; font-size:clamp(1.0625rem, 1.3vw, 1.25rem); }
+.hero-meta{
+  display:flex; flex-wrap:wrap; gap:clamp(1.2rem, 4vw, 3.5rem);
+  padding:1rem 0; position:relative;
+}
+.hero-meta .rule{ position:absolute; left:0; right:0; height:1px; background:var(--rule-dark); transform-origin:left; }
+.hero-meta .rule--t{ top:-1px; } .hero-meta .rule--b{ bottom:-1px; }
+.hero-meta span{ font-size:0.75rem; font-weight:500; letter-spacing:0.14em; text-transform:uppercase; color:rgba(237,230,218,0.78); }
+.hero-ctas{ display:flex; flex-wrap:wrap; align-items:center; gap:clamp(1.2rem, 3vw, 2.4rem); }
+
+/* ============================================================
+   ACT II — TRUST 望 THE READ (light)
+   ============================================================ */
+.trust{ background:var(--bone); padding-block:var(--rhythm) 0; }
+.trust-grid{
+  display:grid; grid-template-columns:1.2fr 1fr; gap:clamp(2rem, 6vw, 6rem);
+  align-items:center; padding-bottom:var(--rhythm);
+}
+.pull-quote{
+  font-family:var(--serif); font-style:italic; font-weight:400;
+  font-size:clamp(1.6rem, 3vw, 2.4rem); line-height:1.3; color:var(--ink);
+  max-width:20ch;
+}
+.pull-quote-attr{ margin-top:1.2rem; font-size:0.75rem; letter-spacing:0.14em; text-transform:uppercase; font-weight:500; color:var(--ink-soft); }
+.stats{ display:flex; flex-direction:column; }
+.stat{
+  display:flex; align-items:baseline; gap:1.4rem;
+  padding:1.3rem 0; border-top:1px solid var(--rule-light);
+}
+.stat:last-child{ border-bottom:1px solid var(--rule-light); }
+.stat .num{
+  font-family:var(--numeral); font-size:clamp(3rem, 5vw, 4.6rem);
+  line-height:0.9; letter-spacing:-0.02em; color:var(--ink); min-width:2.2em;
+}
+.stat .lbl{ font-size:0.75rem; letter-spacing:0.14em; text-transform:uppercase; font-weight:500; }
+
+.marquee{
+  border-top:1px solid var(--rule-light); border-bottom:1px solid var(--rule-light);
+  overflow:hidden; padding:1.1rem 0; background:var(--bone-alt);
+}
+.marquee-track{ display:flex; width:max-content; animation:marq 32s linear infinite; }
+.marquee:hover .marquee-track{ animation-play-state:paused; }
+.marquee-seq{ display:flex; align-items:center; white-space:nowrap; }
+.marquee-seq span{
+  font-family:var(--serif); font-size:clamp(1.1rem, 1.6vw, 1.5rem);
+  color:var(--ink); padding-inline:0.4em;
+}
+.marquee-seq .dot{ color:var(--copper); font-family:var(--sans); font-size:0.9em; }
+@keyframes marq{ from{ transform:translateX(0); } to{ transform:translateX(-50%); } }
+@media (prefers-reduced-motion: reduce){
+  .marquee-track{ animation:none; width:auto; flex-wrap:wrap; }
+  .marquee-seq{ flex-wrap:wrap; white-space:normal; row-gap:0.4em; }
+  .marquee-seq[aria-hidden="true"]{ display:none; }
+}
+
+/* ============================================================
+   ACT III — THE COMPOSITION 組 (signature pinned act, dark)
+   ============================================================ */
+.composition{ background:var(--lacquer); color:var(--on-dark); position:relative; }
+.comp-stage{ position:relative; padding:var(--rhythm) 0; }
+.comp-head{ max-width:1040px; margin-inline:auto; padding-inline:var(--gutter); margin-bottom:clamp(2.5rem, 6vh, 4rem); }
+.comp-head h2{ margin-top:1.1rem; color:var(--on-dark); }
+.comp-counter{ display:none; }
+.comp-numerals{ display:none; }
+
+/* fallback / default: static grid (also the no-JS + reduced-motion + mobile view) */
+.comp-cards{
+  max-width:1040px; margin-inline:auto; padding-inline:var(--gutter);
+  display:grid; grid-template-columns:repeat(2, 1fr); gap:clamp(1.5rem, 3vw, 2.5rem);
+}
+@media (max-width:640px){ .comp-cards{ grid-template-columns:1fr; } }
+.course-card{
+  background:var(--lacquer-warm); border:1px solid var(--rule-dark);
+  padding:1rem 1rem 1.4rem;
+}
+.course-card figure{ margin:0 0 1.1rem; }
+.course-card img{ width:100%; aspect-ratio:4/5; object-fit:cover; }
+.course-card .cc-row{ display:flex; align-items:baseline; gap:0.75em; margin-bottom:0.45rem; }
+.course-card .cc-hz{
+  font-family:var(--numeral); font-size:1.6rem; color:var(--copper); line-height:1;
+}
+.course-card .cc-name{
+  font-family:var(--serif); font-size:clamp(1.35rem, 1.8vw, 1.7rem); color:var(--on-dark);
+}
+.course-card .cc-line{ font-size:0.9375rem; line-height:1.55; color:rgba(237,230,218,0.75); max-width:38ch; }
+.comp-closing{
+  max-width:1040px; margin-inline:auto; padding:clamp(3rem, 8vh, 5rem) var(--gutter) var(--rhythm);
+  font-family:var(--serif); font-size:clamp(1.9rem, 4vw, 3.4rem); line-height:1.1;
+  color:var(--on-dark); text-align:center;
+}
+.comp-closing .comp-closing-inner{ display:inline-block; max-width:24ch; }
+.comp-closing em{ color:var(--copper); }
+
+/* stage mode (desktop + motion): applied by JS as .is-stage */
+.composition.is-stage .comp-stage{
+  height:100vh; padding:0; overflow:hidden;
+}
+.composition.is-stage .comp-head{
+  position:absolute; top:calc(var(--nav-h) + 2vh); left:0; right:0; z-index:3;
+  margin-bottom:0;
+}
+.composition.is-stage .comp-head h2{ font-size:clamp(1.6rem, 2.6vw, 2.4rem); }
+.composition.is-stage .comp-counter{
+  display:block; position:absolute; left:0; right:0; bottom:30%;
+  height:1px; background:var(--rule-dark); z-index:1;
+}
+.composition.is-stage .comp-counter::after{
+  content:""; position:absolute; left:50%; top:0; width:120px; height:1px;
+  transform:translateX(-50%);
+  background:linear-gradient(90deg, transparent, var(--copper), transparent);
+}
+.composition.is-stage .comp-numerals{
+  display:block; position:absolute; top:14%; right:clamp(1.5rem, 10vw, 12rem); z-index:1;
+}
+.composition.is-stage .comp-numeral{
+  position:absolute; top:0; right:0;
+  font-family:var(--numeral); font-size:clamp(6rem, 15vh, 11rem);
+  line-height:1; color:var(--copper); opacity:0;
+}
+.composition.is-stage .comp-cards{
+  display:block; max-width:none; padding:0; position:absolute; inset:0; z-index:2;
+}
+.composition.is-stage .course-card{
+  position:absolute; left:50%; bottom:30%;
+  width:clamp(200px, 19vw, 260px);
+  padding:0.8rem 0.8rem 1.1rem;
+  box-shadow:0 46px 70px rgba(0,0,0,0.55);
+}
+.composition.is-stage .course-card .cc-name{ font-size:1.3rem; }
+.composition.is-stage .course-card .cc-line{ font-size:0.8125rem; }
+.composition.is-stage .course-card figure{ margin-bottom:0.8rem; }
+.composition.is-stage .comp-closing{
+  position:absolute; inset:0; z-index:4; display:flex; align-items:center; justify-content:center;
+  padding:0 var(--gutter); margin:0; opacity:0; pointer-events:none;
+}
+
+/* ============================================================
+   ACT IV — CONDITIONS ATLAS 症 THE MENU (light)
+   ============================================================ */
+.menu-atlas{ background:var(--bone); padding-block:var(--rhythm); }
+.menu-atlas .atlas-head{ margin-bottom:clamp(2.5rem, 6vh, 4.5rem); }
+.menu-atlas h2{ margin-top:1.1rem; }
+.atlas-groups{
+  display:grid; grid-template-columns:repeat(2, 1fr);
+  gap:clamp(2rem, 5vw, 4.5rem) clamp(2rem, 6vw, 6rem);
+}
+@media (max-width:820px){ .atlas-groups{ grid-template-columns:1fr; } }
+.atlas-group .ag-title{
+  font-size:0.75rem; letter-spacing:0.18em; text-transform:uppercase; font-weight:500;
+  color:var(--copper); padding-bottom:0.9rem; border-bottom:1px solid var(--rule-light);
+  display:flex; justify-content:space-between; align-items:baseline;
+}
+.atlas-row{
+  display:flex; align-items:baseline; justify-content:space-between; gap:1rem;
+  padding:1.05rem 0.6rem 1.05rem 0.2rem; border-bottom:1px solid var(--rule-light);
+  transition:background-color .35s ease, padding-left .35s ease;
+}
+.atlas-row:hover{ background:var(--copper-soft); padding-left:0.8rem; }
+.atlas-row .ar-name{ font-family:var(--serif); font-size:clamp(1.25rem, 1.7vw, 1.55rem); color:var(--ink); }
+.atlas-row .ar-note{ font-size:0.8125rem; color:var(--ink-soft); max-width:26ch; text-align:right; }
+.atlas-row .ar-arrow{
+  color:var(--copper); font-family:var(--sans); font-size:1rem;
+  transition:transform .35s cubic-bezier(0.16,1,0.3,1); flex:none;
+}
+.atlas-row:hover .ar-arrow{ transform:translateX(6px); }
+.atlas-foot{
+  margin-top:clamp(2.5rem, 6vh, 4rem); padding-top:1.2rem; border-top:1px solid var(--rule-light);
+  font-size:0.75rem; letter-spacing:0.12em; text-transform:uppercase; font-weight:500;
+  color:var(--ink-soft);
+}
+
+/* ============================================================
+   ACT V — ABOUT 手 ONE PAIR OF HANDS (light editorial)
+   ============================================================ */
+.about{ background:var(--bone-alt); padding-block:var(--rhythm); }
+.about-grid{
+  display:grid; grid-template-columns:1fr 0.9fr 1.1fr;
+  gap:clamp(2rem, 4vw, 4rem); align-items:end;
+}
+@media (max-width:1024px){
+  .about-grid{ grid-template-columns:1fr 1fr; }
+  .about-col-rail{ display:none; }
+}
+@media (max-width:640px){ .about-grid{ grid-template-columns:1fr; align-items:start; } }
+.about-name h2{
+  font-size:clamp(2.6rem, 5.5vw, 5rem); line-height:0.95; letter-spacing:-0.03em;
+}
+.about-name .creds{
+  margin-top:1rem; font-size:0.8125rem; letter-spacing:0.22em; text-transform:uppercase;
+  font-weight:500; color:var(--ink-soft);
+}
+.about-portrait img{ width:100%; aspect-ratio:3/4; object-fit:cover; }
+.about-portrait figcaption{ margin-top:0.7rem; font-size:0.6875rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--ink-soft); }
+.about-body p{ font-size:clamp(1.0625rem, 1.2vw, 1.1875rem); line-height:1.7; }
+.about-body strong{ font-weight:600; color:var(--ink); }
+.about-col-rail img{ width:100%; aspect-ratio:4/5; object-fit:cover; }
+.about-head{ margin-bottom:clamp(2.5rem, 6vh, 4rem); }
+
+/* ============================================================
+   ACT VI — THE RETURN 復 (dark horizontal act)
+   ============================================================ */
+.return{ background:var(--lacquer); color:var(--on-dark); position:relative; overflow:hidden; }
+.return-pin{ position:relative; }
+.return-head{
+  padding:var(--rhythm) var(--gutter) clamp(2rem, 5vh, 3rem);
+  max-width:1040px; margin-inline:auto;
+}
+.return-head h2{ color:var(--on-dark); max-width:12em; }
+.return-head h2 em{ color:var(--copper); }
+.return-head .rh-copy{ margin-top:1.4rem; max-width:40ch; color:rgba(237,230,218,0.75); font-size:1rem; }
+.return-track{
+  display:flex; flex-direction:column; gap:clamp(2rem, 5vh, 3.5rem);
+  padding:0 var(--gutter) var(--rhythm); max-width:1040px; margin-inline:auto;
+}
+.return-frame{ margin:0; flex:none; }
+.return-frame img{ width:100%; height:auto; object-fit:cover; }
+.return-frame figcaption{
+  margin-top:0.8rem; font-size:0.6875rem; letter-spacing:0.18em; text-transform:uppercase;
+  font-weight:500; color:rgba(237,230,218,0.62);
+}
+
+/* horizontal mode (desktop + motion): applied by JS as .is-horizontal */
+.return.is-horizontal .return-pin{ height:100vh; overflow:hidden; }
+.return.is-horizontal .return-head{
+  position:absolute; top:0; left:0; bottom:0; z-index:2; max-width:none; margin:0;
+  width:min(46vw, 640px); display:flex; flex-direction:column; justify-content:center;
+  padding:var(--nav-h) 0 0 clamp(1.5rem, 5vw, 5rem);
+  background:linear-gradient(90deg, var(--lacquer) 62%, rgba(6,5,5,0) 100%);
+  pointer-events:none;
+}
+.return.is-horizontal .return-track{
+  flex-direction:row; align-items:center; height:100%; max-width:none; margin:0;
+  padding:var(--nav-h) 8vw 0 min(48vw, 660px);
+  gap:clamp(2rem, 4vw, 4rem);
+  will-change:transform;
+}
+.return.is-horizontal .return-frame{ height:72vh; display:flex; flex-direction:column; }
+.return.is-horizontal .return-frame img{ height:calc(100% - 2rem); width:auto; max-width:none; }
+
+/* ============================================================
+   ACT VII — TESTIMONIALS 聲 TABLE TALK (light)
+   ============================================================ */
+.reviews{ background:var(--bone); padding-block:var(--rhythm); }
+.reviews .rv-head{ margin-bottom:clamp(2rem, 5vh, 3.5rem); }
+.reviews .rv-stat{
+  margin-top:1.4rem; font-family:var(--serif); font-size:clamp(1.4rem, 2.4vw, 2rem);
+  color:var(--ink);
+}
+.reviews .rv-stat .num{ font-family:var(--numeral); }
+.review-row{
+  display:grid; grid-template-columns:auto 1fr auto; gap:clamp(1.2rem, 3vw, 3rem);
+  align-items:baseline; padding:clamp(1.6rem, 3.5vh, 2.4rem) 0.2rem;
+  border-top:1px solid var(--rule-light);
+}
+.review-row:last-child{ border-bottom:1px solid var(--rule-light); }
+@media (max-width:720px){ .review-row{ grid-template-columns:1fr; gap:0.8rem; } }
+.rv-stars{ color:var(--copper); font-size:0.7rem; letter-spacing:0.35em; flex:none; }
+.rv-quote{
+  font-family:var(--serif); font-size:clamp(1.2rem, 1.9vw, 1.65rem); line-height:1.4;
+  color:var(--ink); max-width:34em;
+}
+.rv-attr{ font-size:0.6875rem; letter-spacing:0.16em; text-transform:uppercase; font-weight:500; color:var(--ink-soft); white-space:nowrap; }
+
+/* ============================================================
+   ACT VIII — RESERVE 約 (dark)
+   ============================================================ */
+.reserve{
+  position:relative; background:var(--lacquer); color:var(--on-dark);
+  min-height:92vh; display:flex; align-items:center; overflow:hidden;
+}
+.reserve-xray{
+  position:absolute; top:50%; right:-2%; transform:translateY(-50%);
+  height:110%; width:auto; opacity:0.12; pointer-events:none;
+  filter:grayscale(1);
+}
+.reserve-inner{
+  position:relative; z-index:2; max-width:1040px; margin-inline:auto; width:100%;
+  padding:calc(var(--rhythm) + var(--nav-h)) var(--gutter) var(--rhythm);
+  display:flex; flex-direction:column; gap:clamp(1.6rem, 4vh, 2.6rem);
+}
+.reserve h2{ color:var(--on-dark-hi); font-size:clamp(2.4rem, 5.5vw, 5rem); }
+.reserve h2 em{ color:var(--copper); }
+.reserve .rs-sub{ color:rgba(237,230,218,0.78); font-size:1rem; letter-spacing:0.04em; }
+.reserve .btn--copper{ align-self:flex-start; font-size:0.9375rem; padding:1.15em 2.2em; }
+.hours{
+  display:grid; grid-template-columns:auto 1fr; gap:0.55rem 2.2rem;
+  margin-top:0.6rem; padding-top:1.4rem; border-top:1px solid var(--rule-dark);
+  max-width:520px;
+}
+.hours dt, .hours dd{
+  font-size:0.75rem; letter-spacing:0.14em; text-transform:uppercase; font-weight:500;
+}
+.hours dt{ color:rgba(237,230,218,0.6); }
+.hours dd{ color:var(--on-dark); }
+
+/* ============================================================
+   ACT IX — CONTACT + FOOTER 地 THE ADDRESS (light)
+   ============================================================ */
+.contact{ background:var(--bone); padding-block:var(--rhythm) 0; }
+.contact-grid{
+  display:grid; grid-template-columns:1fr 1fr; gap:clamp(2rem, 6vw, 6rem);
+  padding-bottom:var(--rhythm);
+}
+@media (max-width:720px){ .contact-grid{ grid-template-columns:1fr; } }
+.contact h2{ margin-top:1.1rem; }
+.contact address{ font-style:normal; margin-top:1.6rem; line-height:1.8; color:var(--ink-soft); }
+.contact-links{ display:flex; flex-direction:column; justify-content:flex-end; }
+.contact-links a{
+  display:flex; justify-content:space-between; align-items:baseline; gap:1rem;
+  text-decoration:none; padding:1.1rem 0.2rem;
+  border-top:1px solid var(--rule-light);
+  font-family:var(--serif); font-size:clamp(1.2rem, 1.7vw, 1.5rem); color:var(--ink);
+  transition:background-color .35s ease, padding-left .35s ease;
+}
+.contact-links a:last-child{ border-bottom:1px solid var(--rule-light); }
+.contact-links a:hover{ background:var(--copper-soft); padding-left:0.8rem; }
+.contact-links a .cl-lbl{ font-family:var(--sans); font-size:0.6875rem; letter-spacing:0.16em; text-transform:uppercase; font-weight:500; color:var(--ink-soft); }
+.site-footer{
+  border-top:1px solid var(--rule-light); text-align:center;
+  padding:clamp(3rem, 8vh, 5rem) var(--gutter) 2.2rem;
+}
+.site-footer p{ max-width:none; margin-inline:auto; }
+.site-footer .ft-lockup{
+  font-family:var(--serif); font-size:clamp(1.8rem, 4vw, 3rem);
+  letter-spacing:0.2em; text-transform:uppercase; color:var(--ink); font-weight:400;
+}
+.site-footer .ft-city{
+  margin-top:0.9rem; font-size:0.75rem; letter-spacing:0.3em; text-transform:uppercase;
+  font-weight:500; color:var(--ink-soft);
+}
+.site-footer .ft-hanzi{
+  margin-top:2.2rem; font-family:var(--serif); font-size:1.3rem;
+  letter-spacing:0.9em; text-indent:0.9em;
+  color:var(--ink); opacity:0.08;
+}
+.site-footer .ft-legal{
+  margin-top:2.4rem; font-size:0.6875rem; letter-spacing:0.08em; color:var(--ink-soft);
+  display:flex; flex-wrap:wrap; justify-content:center; gap:0.4em 1.6em;
+}
+
+/* ---------- responsive tighten ---------- */
+@media (max-width:640px){
+  .trust-grid{ grid-template-columns:1fr; }
+  .hero h1{ font-size:clamp(2.6rem, 13vw, 4rem); }
+  .review-row .rv-attr{ white-space:normal; }
+  .reserve-xray{ height:70%; right:-18%; }
+}
+</style>
+</head>
+<body>
+
+<a class="sr-only" href="#seat">Skip to content</a>
+
+<!-- ======================= NAV ======================= -->
+<header class="site-nav" data-theme="dark" id="site-nav">
+  <div class="nav-inner">
+    <a class="wordmark" href="#seat" aria-label="Envitae Health Group — back to top">
+      <span class="wm-serif">Envitae</span>
+      <span class="wm-sub">Health Group</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#composition">The Method</a>
+      <a href="#menu">What We Treat</a>
+      <a href="#dr-wong">Dr. Wong</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn nav-cta" href="tel:+16268881322">Call (626) 888-1322</a>
+    <button class="nav-burger" aria-expanded="false" aria-controls="menu-overlay" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- mobile overlay menu -->
+<div class="menu-overlay" id="menu-overlay">
+  <nav aria-label="Mobile">
+    <a class="ov-link" href="#composition">The Method<span class="ov-hz" lang="zh" aria-hidden="true">組</span></a>
+    <a class="ov-link" href="#menu">What We Treat<span class="ov-hz" lang="zh" aria-hidden="true">症</span></a>
+    <a class="ov-link" href="#dr-wong">Dr. Wong<span class="ov-hz" lang="zh" aria-hidden="true">手</span></a>
+    <a class="ov-link" href="#reviews">Reviews<span class="ov-hz" lang="zh" aria-hidden="true">聲</span></a>
+    <a class="ov-link" href="#contact">Contact<span class="ov-hz" lang="zh" aria-hidden="true">地</span></a>
+  </nav>
+  <a class="btn btn--ondark ov-cta" href="tel:+16268881322">Call (626) 888-1322</a>
+</div>
+
+<main>
+
+<!-- ======================= 席 · HERO ======================= -->
+<section class="hero" id="seat" data-theme="dark" aria-label="Envitae Health Group — take a seat">
+  <div class="hero-bg" aria-hidden="true">
+    <img src="assets/img/hero-adjust.jpg" alt="" width="750" height="1000" fetchpriority="high">
+  </div>
+  <div class="hero-content">
+    <p class="eyebrow hero-eyebrow"><span class="hz" lang="zh" aria-hidden="true">席</span> Course <span class="hz-n" lang="zh" aria-hidden="true">一</span> — Take a Seat</p>
+    <h1 class="hero-h1">Healing, served <em>omakase.</em></h1>
+    <p class="hero-dek">Chiropractic, acupuncture, and eleven more modalities — composed for your body by one dual-licensed practitioner. No set menu. No assembly line.</p>
+    <div class="hero-meta">
+      <span class="rule rule--t" aria-hidden="true"></span>
+      <span>Alhambra, CA</span>
+      <span>Eric Wong, DC · L.Ac</span>
+      <span>5.0 on Yelp — 116 Reviews</span>
+      <span class="rule rule--b" aria-hidden="true"></span>
+    </div>
+    <div class="hero-ctas">
+      <a class="btn btn--ondark" href="tel:+16268881322">Call (626) 888-1322</a>
+      <a class="ghost-link" href="#composition">See tonight's composition <span class="arr" aria-hidden="true">↓</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= 望 · TRUST ======================= -->
+<section class="trust" id="the-read" data-theme="light" aria-label="The read — trust">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal><span class="hz" lang="zh" aria-hidden="true">望</span> Course <span class="hz-n" lang="zh" aria-hidden="true">二</span> — The Read</p>
+    <div class="trust-grid" style="margin-top:clamp(2rem,5vh,3.5rem)">
+      <blockquote data-reveal>
+        <p class="pull-quote">&ldquo;He takes time to examine&nbsp;you.&rdquo;</p>
+        <footer class="pull-quote-attr">— Athena M., five-star review</footer>
+      </blockquote>
+      <div class="stats" data-reveal>
+        <div class="stat">
+          <span class="num" data-count="5.0" data-decimals="1">5.0</span>
+          <span class="lbl">Yelp rating</span>
+        </div>
+        <div class="stat">
+          <span class="num" data-count="116">116</span>
+          <span class="lbl">Reviews</span>
+        </div>
+        <div class="stat">
+          <span class="num" data-count="13">13</span>
+          <span class="lbl">Modalities on the counter</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="marquee" aria-label="Conditions treated, from real reviews">
+    <div class="marquee-track">
+      <div class="marquee-seq">
+        <span>tennis elbow</span><span class="dot" aria-hidden="true">·</span>
+        <span>sciatica</span><span class="dot" aria-hidden="true">·</span>
+        <span>TMJ</span><span class="dot" aria-hidden="true">·</span>
+        <span>plantar fasciitis</span><span class="dot" aria-hidden="true">·</span>
+        <span>sprained ankle</span><span class="dot" aria-hidden="true">·</span>
+        <span>migraines</span><span class="dot" aria-hidden="true">·</span>
+        <span>neck &amp; shoulder pain</span><span class="dot" aria-hidden="true">·</span>
+        <span>knee pain</span><span class="dot" aria-hidden="true">·</span>
+        <span>back pain</span><span class="dot" aria-hidden="true">·</span>
+      </div>
+      <div class="marquee-seq" aria-hidden="true">
+        <span>tennis elbow</span><span class="dot">·</span>
+        <span>sciatica</span><span class="dot">·</span>
+        <span>TMJ</span><span class="dot">·</span>
+        <span>plantar fasciitis</span><span class="dot">·</span>
+        <span>sprained ankle</span><span class="dot">·</span>
+        <span>migraines</span><span class="dot">·</span>
+        <span>neck &amp; shoulder pain</span><span class="dot">·</span>
+        <span>knee pain</span><span class="dot">·</span>
+        <span>back pain</span><span class="dot">·</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= 組 · THE COMPOSITION (signature pinned act) ======================= -->
+<section class="composition" id="composition" data-theme="dark" aria-label="Tonight's composition — the method">
+  <div class="comp-stage">
+    <div class="comp-head">
+      <p class="eyebrow"><span class="hz" lang="zh" aria-hidden="true">組</span> Course <span class="hz-n" lang="zh" aria-hidden="true">三</span> — The Composition</p>
+      <h2>Tonight's composition.</h2>
+    </div>
+    <div class="comp-counter" aria-hidden="true"></div>
+    <div class="comp-numerals" aria-hidden="true">
+      <span class="comp-numeral" lang="zh">一</span>
+      <span class="comp-numeral" lang="zh">二</span>
+      <span class="comp-numeral" lang="zh">三</span>
+      <span class="comp-numeral" lang="zh">四</span>
+      <span class="comp-numeral" lang="zh">五</span>
+      <span class="comp-numeral" lang="zh">六</span>
+    </div>
+    <ol class="comp-cards">
+      <li class="course-card">
+        <figure>
+          <img class="bw" src="assets/img/course-1-read.jpg" alt="Dr. Wong explaining the spine with an anatomical model" width="1000" height="750" loading="lazy">
+        </figure>
+        <div class="cc-row"><span class="cc-hz" lang="zh" aria-hidden="true">一</span><h3 class="cc-name">The Read</h3></div>
+        <p class="cc-line">Every session opens with hands-on assessment, not a clipboard.</p>
+      </li>
+      <li class="course-card">
+        <figure>
+          <img class="bw" src="assets/img/course-2-adjustment.jpg" alt="Chiropractic treatment table in the Envitae studio" width="1000" height="1000" loading="lazy">
+        </figure>
+        <div class="cc-row"><span class="cc-hz" lang="zh" aria-hidden="true">二</span><h3 class="cc-name">The Adjustment</h3></div>
+        <p class="cc-line">Chiropractic, ArthroStim, flexion distraction, Y-strap — structure first.</p>
+      </li>
+      <li class="course-card">
+        <figure>
+          <img class="bw" src="assets/img/course-3-needle.jpg" alt="Close-up of acupuncture needles being placed" width="1000" height="750" loading="lazy">
+        </figure>
+        <div class="cc-row"><span class="cc-hz" lang="zh" aria-hidden="true">三</span><h3 class="cc-name">The Needle</h3></div>
+        <p class="cc-line">Acupuncture placed where the exam says, not where the chart does.</p>
+      </li>
+      <li class="course-card">
+        <figure>
+          <img class="bw" src="assets/img/course-4-cupping.jpg" alt="Cupping therapy in progress" width="750" height="1000" loading="lazy">
+        </figure>
+        <div class="cc-row"><span class="cc-hz" lang="zh" aria-hidden="true">四</span><h3 class="cc-name">Fire &amp; Pressure</h3></div>
+        <p class="cc-line">Cupping, gua sha, myofascial release for tissue that won't let go.</p>
+      </li>
+      <li class="course-card">
+        <figure>
+          <img class="bw" src="assets/img/course-5-piezowave.jpg" alt="PiezoWave shockwave therapy device" width="750" height="1000" loading="lazy">
+        </figure>
+        <div class="cc-row"><span class="cc-hz" lang="zh" aria-hidden="true">五</span><h3 class="cc-name">The Wave</h3></div>
+        <p class="cc-line">PiezoWave shockwave and IASTM for stubborn, deep adhesions.</p>
+      </li>
+      <li class="course-card">
+        <figure>
+          <img class="bw" src="assets/img/swim-butterfly.jpg" alt="Competitive swimmer mid-race in the butterfly stroke" width="1000" height="667" loading="lazy">
+        </figure>
+        <div class="cc-row"><span class="cc-hz" lang="zh" aria-hidden="true">六</span><h3 class="cc-name">The Return</h3></div>
+        <p class="cc-line">Kinesiotaping, herbs, and a plan to get you back — most patients feel the shift in one or two visits.</p>
+      </li>
+    </ol>
+    <p class="comp-closing"><span class="comp-closing-inner">Thirteen modalities. One <em>composer.</em></span></p>
+  </div>
+</section>
+
+<!-- ======================= 症 · THE MENU ======================= -->
+<section class="menu-atlas" id="menu" data-theme="light" aria-label="What we treat">
+  <div class="wrap">
+    <div class="atlas-head">
+      <p class="eyebrow" data-reveal><span class="hz" lang="zh" aria-hidden="true">症</span> Course <span class="hz-n" lang="zh" aria-hidden="true">四</span> — The Menu</p>
+      <h2 data-reveal data-split>What the counter serves.</h2>
+    </div>
+    <div class="atlas-groups">
+      <div class="atlas-group" data-reveal>
+        <h3 class="ag-title">Acute &amp; sport injury</h3>
+        <ul>
+          <li class="atlas-row"><span class="ar-name">Sprains &amp; sprained ankles</span><span class="ar-arrow" aria-hidden="true">→</span></li>
+          <li class="atlas-row"><span class="ar-name">Tennis elbow</span><span class="ar-arrow" aria-hidden="true">→</span></li>
+          <li class="atlas-row"><span class="ar-name">Knee pain</span><span class="ar-arrow" aria-hidden="true">→</span></li>
+          <li class="atlas-row"><span class="ar-name">Shoulder &amp; wrist pain</span><span class="ar-arrow" aria-hidden="true">→</span></li>
+        </ul>
+      </div>
+      <div class="atlas-group" data-reveal>
+        <h3 class="ag-title">Chronic &amp; structural</h3>
+        <ul>
+          <li class="atlas-row"><span class="ar-name">Sciatica</span><span class="ar-arrow" aria-hidden="true">→</span></li>
+          <li class="atlas-row"><span class="ar-name">Back pain</span><span class="ar-arrow" aria-hidden="true">→</span></li>
+          <li class="atlas-row"><span class="ar-name">Neck pain</span><span class="ar-arrow" aria-hidden="true">→</span></li>
+          <li class="atlas-row"><span class="ar-name">Plantar fasciitis</span><span class="ar-arrow" aria-hidden="true">→</span></li>
+        </ul>
+      </div>
+      <div class="atlas-group" data-reveal>
+        <h3 class="ag-title">Head &amp; jaw</h3>
+        <ul>
+          <li class="atlas-row"><span class="ar-name">TMJ</span><span class="ar-arrow" aria-hidden="true">→</span></li>
+          <li class="atlas-row"><span class="ar-name">Migraines</span><span class="ar-arrow" aria-hidden="true">→</span></li>
+        </ul>
+      </div>
+      <div class="atlas-group" data-reveal>
+        <h3 class="ag-title">Recovery &amp; rehab</h3>
+        <ul>
+          <li class="atlas-row"><span class="ar-name">Post-injury rehabilitation</span><span class="ar-arrow" aria-hidden="true">→</span></li>
+          <li class="atlas-row">
+            <span class="ar-name">Herbal support</span>
+            <span class="ar-note">incl. his published herbal treatment for COVID-vaccine side effects</span>
+            <span class="ar-arrow" aria-hidden="true">→</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <p class="atlas-foot" data-reveal>Cash pay &amp; some PPO plans · not able to accept ASH, Medicare, MediCal, HealthNet, or HMO.</p>
+  </div>
+</section>
+
+<!-- ======================= 手 · ABOUT ======================= -->
+<section class="about" id="dr-wong" data-theme="light" aria-label="About Dr. Eric Wong">
+  <div class="wrap">
+    <div class="about-head">
+      <p class="eyebrow" data-reveal><span class="hz" lang="zh" aria-hidden="true">手</span> Course <span class="hz-n" lang="zh" aria-hidden="true">五</span> — One Pair of Hands</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-name" data-reveal>
+        <h2 data-split>Dr. Eric Wong</h2>
+        <p class="creds">DC · L.Ac</p>
+      </div>
+      <figure class="about-portrait" data-reveal>
+        <img src="assets/img/portrait-dr-wong.jpg" alt="Portrait of Dr. Eric Wong" width="750" height="1000" loading="lazy">
+        <figcaption>Dr. Eric Wong — Envitae Health Group, Alhambra</figcaption>
+      </figure>
+      <div class="about-body bio-body" data-reveal>
+        <p>Dr. Wong holds two licenses — <strong>Doctor of Chiropractic</strong> and <strong>Licensed Acupuncturist</strong> — so a session at Envitae never stops at one discipline. He examines first, then composes: an adjustment where structure demands it, needles where the tissue asks, cupping, shockwave, herbs — <strong>whatever your body needs, in the order it needs it.</strong> Patients text him directly; most feel a significant shift <strong>within one or two visits</strong>.</p>
+      </div>
+      <figure class="about-col-rail" data-reveal>
+        <img class="bw" src="assets/img/exam-neck.jpg" alt="Dr. Wong performing a hands-on neck examination" width="1000" height="665" loading="lazy">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= 復 · THE RETURN (horizontal act) ======================= -->
+<section class="return" id="return" data-theme="dark" aria-label="The return — athletes">
+  <div class="return-pin">
+    <div class="return-head">
+      <p class="eyebrow"><span class="hz" lang="zh" aria-hidden="true">復</span> Course <span class="hz-n" lang="zh" aria-hidden="true">六</span> — The Return</p>
+      <h2 style="margin-top:1.1rem" data-split>His patients don't just recover. They <em>compete.</em></h2>
+      <p class="rh-copy">From Olympic Trials lanes to weekend pickleball — the goal is never just &ldquo;pain-free.&rdquo; It's back in the game.</p>
+    </div>
+    <div class="return-track">
+      <figure class="return-frame">
+        <img class="bw" src="assets/img/return-olympic-trials.jpg" alt="Swimmer competing at the Olympic Trials pool" width="750" height="1000" loading="lazy">
+        <figcaption>Elite swimming at the Olympic Trials</figcaption>
+      </figure>
+      <figure class="return-frame">
+        <img class="bw" src="assets/img/swim-butterfly.jpg" alt="Swimmer mid-race in the butterfly stroke" width="1000" height="667" loading="lazy">
+        <figcaption></figcaption>
+      </figure>
+      <figure class="return-frame">
+        <img class="bw" src="assets/img/return-breaststroke.jpg" alt="Swimmer racing breaststroke" width="1000" height="668" loading="lazy">
+        <figcaption></figcaption>
+      </figure>
+      <figure class="return-frame">
+        <img class="bw" src="assets/img/return-rowing.jpg" alt="Rowing four at full stride on open water" width="1000" height="494" loading="lazy">
+        <figcaption>High quality performance thanks to Dr. Wong</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= 聲 · TABLE TALK ======================= -->
+<section class="reviews" id="reviews" data-theme="light" aria-label="Reviews — table talk">
+  <div class="wrap">
+    <div class="rv-head">
+      <p class="eyebrow" data-reveal><span class="hz" lang="zh" aria-hidden="true">聲</span> Table Talk</p>
+      <p class="rv-stat" data-reveal><span class="num" data-count="112">112</span> of 116 Yelp reviews — five stars.</p>
+    </div>
+    <ul>
+      <li class="review-row" data-reveal>
+        <span class="rv-stars" aria-hidden="true">★★★★★</span><span class="sr-only">Five stars.</span>
+        <blockquote class="rv-quote">&ldquo;I highly recommend Dr. Wong. My condition usually improves significantly after 1 treatment.&rdquo;</blockquote>
+        <span class="rv-attr">Xinyue W. · May 2026</span>
+      </li>
+      <li class="review-row" data-reveal>
+        <span class="rv-stars" aria-hidden="true">★★★★★</span><span class="sr-only">Five stars.</span>
+        <blockquote class="rv-quote">&ldquo;My tennis elbow is gone after a couple treatments from Dr. Wong&hellip; I am back to playing pickleball now!&rdquo;</blockquote>
+        <span class="rv-attr">Zephyrine T. · Aug 2025</span>
+      </li>
+      <li class="review-row" data-reveal>
+        <span class="rv-stars" aria-hidden="true">★★★★★</span><span class="sr-only">Five stars.</span>
+        <blockquote class="rv-quote">&ldquo;I saw Dr. Wong for several old, lingering injuries, including TMJ, plantar fasciitis, sprained ankles, knee pain, back pain, neck pain, sciatica&hellip;&rdquo;</blockquote>
+        <span class="rv-attr">Amy L. · Jul 2025</span>
+      </li>
+      <li class="review-row" data-reveal>
+        <span class="rv-stars" aria-hidden="true">★★★★★</span><span class="sr-only">Five stars.</span>
+        <blockquote class="rv-quote">&ldquo;After one treatment with Dr. Eric Wong, my ankle improved significantly.&rdquo;</blockquote>
+        <span class="rv-attr">Gina L. · Sep 2024</span>
+      </li>
+      <li class="review-row" data-reveal>
+        <span class="rv-stars" aria-hidden="true">★★★★★</span><span class="sr-only">Five stars.</span>
+        <blockquote class="rv-quote">&ldquo;He's extremely kind, knowledgeable and professional. He takes time to examine you.&rdquo;</blockquote>
+        <span class="rv-attr">Athena M. · Jul 2024</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ======================= 約 · RESERVE ======================= -->
+<section class="reserve" id="reserve" data-theme="dark" aria-label="Reserve — call the clinic">
+  <img class="reserve-xray" src="assets/img/xray-hand.jpg" alt="" width="462" height="1000" loading="lazy" aria-hidden="true">
+  <div class="reserve-inner">
+    <p class="eyebrow"><span class="hz" lang="zh" aria-hidden="true">約</span> Reserve</p>
+    <h2 data-split>Take a seat at the <em>counter.</em></h2>
+    <p class="rs-sub">Same-week appointments · Ste 301/302, 723 S Garfield Ave, Alhambra</p>
+    <a class="btn btn--copper magnetic" href="tel:+16268881322">Call (626) 888-1322</a>
+    <dl class="hours">
+      <dt>Mon–Wed</dt><dd>8:30–2:30 · 4:30–7:30</dd>
+      <dt>Thu</dt><dd>8:30–12:30 · 1:30–7:30</dd>
+      <dt>Fri</dt><dd>8:30–1:00 · 2:00–7:30</dd>
+      <dt>Sat–Sun</dt><dd>Closed</dd>
+    </dl>
+  </div>
+</section>
+
+<!-- ======================= 地 · THE ADDRESS ======================= -->
+<section class="contact" id="contact" data-theme="light" aria-label="Contact and address">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div data-reveal>
+        <p class="eyebrow"><span class="hz" lang="zh" aria-hidden="true">地</span> The Address</p>
+        <h2>Envitae Health Group</h2>
+        <address>
+          723 S Garfield Ave, Ste 301/302<br>
+          Alhambra, CA 91801
+        </address>
+      </div>
+      <div class="contact-links" data-reveal>
+        <a href="tel:+16268881322"><span>(626) 888-1322</span><span class="cl-lbl">Call</span></a>
+        <a href="https://maps.google.com/?q=723+S+Garfield+Ave+Ste+301,+Alhambra,+CA+91801" target="_blank" rel="noopener"><span>723 S Garfield Ave</span><span class="cl-lbl">Open on map</span></a>
+        <a href="https://instagram.com/ericwongclinic" target="_blank" rel="noopener"><span>@ericwongclinic</span><span class="cl-lbl">Instagram</span></a>
+        <a href="https://www.yelp.com/biz/eric-wong-dc-envitae-health-alhambra" target="_blank" rel="noopener"><span>5.0 · 116 reviews</span><span class="cl-lbl">Yelp</span></a>
+      </div>
+    </div>
+  </div>
+  <footer class="site-footer">
+    <p class="ft-lockup">Envitae Health Group</p>
+    <p class="ft-city">Alhambra, California</p>
+    <p class="ft-hanzi" lang="zh" aria-hidden="true">席 望 組 症 手 復 聲 約 地</p>
+    <p class="ft-legal">
+      <span>&copy; 2026 Envitae Health Group</span>
+      <span>Demo concept by The Practice Factor</span>
+    </p>
+  </footer>
+</section>
+
+</main>
+
+<div class="grain" aria-hidden="true"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- mobile overlay menu (works without GSAP) ---------- */
+  var burger = document.querySelector('.nav-burger');
+  var overlay = document.getElementById('menu-overlay');
+  var docEl = document.documentElement;
+  function closeMenu(){
+    docEl.classList.remove('menu-open');
+    burger.setAttribute('aria-expanded', 'false');
+    burger.setAttribute('aria-label', 'Open menu');
+  }
+  burger.addEventListener('click', function(){
+    var open = docEl.classList.toggle('menu-open');
+    burger.setAttribute('aria-expanded', String(open));
+    burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    if (open && window.gsap && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+      gsap.fromTo('#menu-overlay .ov-link',
+        { y: 36, opacity: 0 },
+        { y: 0, opacity: 1, duration: 0.7, stagger: 0.07, ease: 'power3.out', overwrite: true });
+      gsap.fromTo('#menu-overlay .ov-cta',
+        { y: 24, opacity: 0 },
+        { y: 0, opacity: 1, duration: 0.6, delay: 0.35, ease: 'power3.out', overwrite: true });
+    }
+  });
+  overlay.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', closeMenu); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeMenu(); });
+
+  /* ---------- everything below needs GSAP ---------- */
+  if (!window.gsap || !window.ScrollTrigger) return;
+  gsap.registerPlugin(ScrollTrigger);
+
+  var nav = document.getElementById('site-nav');
+  var reduceMQ = matchMedia('(prefers-reduced-motion: reduce)');
+
+  /* ---------- nav condense + per-act chrome inversion (class toggles, not motion) ---------- */
+  ScrollTrigger.create({
+    start: 90,
+    end: 'max',
+    onToggle: function(self){ nav.classList.toggle('is-condensed', self.isActive); }
+  });
+  /* live rect lookup instead of per-section triggers: pinned acts (composition,
+     return) keep their pin-spacer scroll distance, which static trigger math
+     misses — getBoundingClientRect reports the pinned position correctly */
+  var themeSections = gsap.utils.toArray('main section[data-theme]');
+  function syncNavTheme(){
+    var probe = nav.offsetHeight * 0.6;
+    for (var i = themeSections.length - 1; i >= 0; i--) {
+      var r = themeSections[i].getBoundingClientRect();
+      if (r.top <= probe && r.bottom > probe) {
+        nav.setAttribute('data-theme', themeSections[i].getAttribute('data-theme'));
+        return;
+      }
+    }
+  }
+  ScrollTrigger.create({ start: 0, end: 'max', onUpdate: syncNavTheme, onRefresh: syncNavTheme });
+
+  /* ---------- custom word splitter (no SplitText) ---------- */
+  function splitWords(el){
+    /* idempotent: if already split (matchMedia context re-run), reuse spans */
+    if (el.getAttribute('data-split-done')){
+      return gsap.utils.toArray(el.querySelectorAll('.sw'));
+    }
+    var words = [];
+    function wrapWord(str){
+      var mask = document.createElement('span'); mask.className = 'sl';
+      var w = document.createElement('span'); w.className = 'sw';
+      w.textContent = str; mask.appendChild(w); words.push(w);
+      return mask;
+    }
+    var frag = document.createDocumentFragment();
+    Array.prototype.slice.call(el.childNodes).forEach(function(node){
+      if (node.nodeType === 3){
+        node.textContent.split(/(\s+)/).forEach(function(part){
+          if (!part) return;
+          if (/^\s+$/.test(part)) frag.appendChild(document.createTextNode(' '));
+          else frag.appendChild(wrapWord(part));
+        });
+      } else if (node.nodeType === 1){
+        var mask = document.createElement('span'); mask.className = 'sl';
+        var w = document.createElement('span'); w.className = 'sw';
+        w.appendChild(node.cloneNode(true)); mask.appendChild(w); words.push(w);
+        frag.appendChild(mask); frag.appendChild(document.createTextNode(' '));
+      }
+    });
+    el.innerHTML = ''; el.appendChild(frag);
+    el.setAttribute('data-split-done', '1');
+    return words;
+  }
+
+  /* ---------- Lenis smooth scroll + anchor routing ---------- */
+  var lenis = null;
+  function anchorScroll(e){
+    var a = e.currentTarget;
+    var id = a.getAttribute('href');
+    if (!id || id.charAt(0) !== '#') return;
+    var target = document.querySelector(id);
+    if (!target) return;
+    e.preventDefault();
+    if (lenis) lenis.scrollTo(target, { offset: -20 });
+    else target.scrollIntoView(reduceMQ.matches ? {} : { behavior: 'smooth' });
+  }
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    if (a.getAttribute('href').length > 1) a.addEventListener('click', anchorScroll);
+  });
+
+  /* ---------- all motion inside matchMedia ---------- */
+  var mm = gsap.matchMedia();
+  mm.add({
+    motionOK: '(prefers-reduced-motion: no-preference)',
+    reduce:   '(prefers-reduced-motion: reduce)',
+    desktop:  '(min-width: 861px)',
+    fine:     '(pointer: fine)'
+  }, function(ctx){
+    var c = ctx.conditions;
+    var cleanups = [];
+
+    if (c.reduce){
+      /* Static experience: no Lenis, no scrubs, no reveals. Content is
+         fully visible by default CSS; nothing was hidden outside JS. */
+      return function(){};
+    }
+
+    /* Lenis */
+    if (window.Lenis){
+      lenis = new Lenis();
+      lenis.on('scroll', ScrollTrigger.update);
+      var raf = function(t){ lenis.raf(t * 1000); };
+      gsap.ticker.add(raf);
+      gsap.ticker.lagSmoothing(0);
+      cleanups.push(function(){
+        gsap.ticker.remove(raf);
+        lenis.destroy();
+        lenis = null;
+      });
+    }
+
+    /* ----- hero load timeline ----- */
+    var heroWords = splitWords(document.querySelector('.hero-h1'));
+    var heroTl = gsap.timeline({ defaults: { ease: 'expo.out' }, delay: 0.15 });
+    heroTl
+      .fromTo('.hero-meta .rule', { scaleX: 0 }, { scaleX: 1, duration: 1.2, stagger: 0.1 }, 0)
+      .fromTo('.hero-eyebrow', { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8 }, 0.1)
+      .fromTo(heroWords, { yPercent: 115 }, { yPercent: 0, duration: 1.1, stagger: 0.09 }, 0.25)
+      .fromTo('.hero-dek', { y: 26, opacity: 0 }, { y: 0, opacity: 1, duration: 0.9 }, 0.85)
+      .fromTo('.hero-meta span:not(.rule)', { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, stagger: 0.08 }, 1.0)
+      .fromTo('.hero-ctas > *', { y: 18, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, stagger: 0.12 }, 1.25);
+
+    /* Ken-Burns drift on the hero photograph */
+    gsap.fromTo('.hero-bg img', { scale: 1 }, { scale: 1.06, duration: 18, ease: 'sine.inOut' });
+
+    /* ----- generic scroll reveals ----- */
+    gsap.utils.toArray('[data-reveal]').forEach(function(el){
+      gsap.fromTo(el, { y: 36, opacity: 0 }, {
+        y: 0, opacity: 1, duration: 0.9, ease: 'power3.out',
+        scrollTrigger: { trigger: el, start: 'top 84%', once: true }
+      });
+    });
+
+    /* ----- split-word rises on section headings ----- */
+    gsap.utils.toArray('[data-split]').forEach(function(h){
+      var ws = splitWords(h);
+      gsap.fromTo(ws, { yPercent: 115 }, {
+        yPercent: 0, duration: 1.0, stagger: 0.07, ease: 'power3.out',
+        scrollTrigger: { trigger: h, start: 'top 84%', once: true }
+      });
+    });
+
+    /* ----- count-up stats ----- */
+    gsap.utils.toArray('[data-count]').forEach(function(el){
+      var end = parseFloat(el.getAttribute('data-count'));
+      var dec = parseInt(el.getAttribute('data-decimals') || '0', 10);
+      var obj = { v: 0 };
+      gsap.to(obj, {
+        v: end, duration: 1.8, ease: 'power2.out',
+        scrollTrigger: { trigger: el, start: 'top 86%', once: true },
+        onUpdate: function(){ el.textContent = obj.v.toFixed(dec); },
+        onComplete: function(){ el.textContent = end.toFixed(dec); }
+      });
+    });
+
+    /* ----- editorial bold-in (variable weight ramp) ----- */
+    gsap.utils.toArray('.bio-body strong').forEach(function(s){
+      gsap.fromTo(s,
+        { color: '#40392F', fontVariationSettings: "'wght' 330" },
+        { color: '#0B0A08', fontVariationSettings: "'wght' 600", ease: 'none',
+          scrollTrigger: { trigger: s, start: 'top 88%', end: 'top 58%', scrub: true } });
+    });
+
+    /* =====================================================
+       SIGNATURE ACT — Tonight's Composition (desktop only)
+       Six course cards set down onto the counter hairline.
+       ===================================================== */
+    var comp = document.getElementById('composition');
+    if (c.desktop){
+      comp.classList.add('is-stage');
+      cleanups.push(function(){ comp.classList.remove('is-stage'); });
+
+      var cards = gsap.utils.toArray('.course-card');
+      var nums = gsap.utils.toArray('.comp-numeral');
+      var closing = comp.querySelector('.comp-closing');
+      var SHIFT = 118;               /* xPercent per placement step */
+      var COURSE = 10;               /* timeline units per course   */
+
+      gsap.set(cards, {
+        xPercent: -50, y: '115vh', scale: 1.04, opacity: 1,
+        boxShadow: '0 46px 70px rgba(0,0,0,0.55)'
+      });
+      gsap.set(nums, { opacity: 0, y: 30 });
+      gsap.set(closing, { opacity: 0, y: 40 });
+
+      var tl = gsap.timeline({
+        scrollTrigger: {
+          trigger: comp.querySelector('.comp-stage'),
+          start: 'top top',
+          end: '+=400%',
+          pin: true,
+          scrub: true,
+          anticipatePin: 1
+        }
+      });
+
+      cards.forEach(function(card, i){
+        var at = i * COURSE;
+        /* numeral crossfade in the upper register */
+        if (i > 0) tl.to(nums[i - 1], { opacity: 0, y: -26, duration: 1.6, ease: 'power2.in' }, at);
+        tl.to(nums[i], { opacity: 1, y: 0, duration: 2.2, ease: 'power2.out' }, at + 0.4);
+        /* the plate is set down: rise from below the fold, then a 12vh settle */
+        tl.to(card, { y: '12vh', duration: 3.4, ease: 'power1.out' }, at);
+        tl.to(card, {
+          y: 0, scale: 1,
+          boxShadow: '0 14px 26px rgba(0,0,0,0.45)',
+          duration: 2.4, ease: 'power3.out'
+        }, at + 3.4);
+        /* previously placed courses slide left along the counter and dim */
+        for (var j = 0; j < i; j++){
+          tl.to(cards[j], {
+            xPercent: -50 - SHIFT * (i - j),
+            duration: 3.2, ease: 'power2.inOut'
+          }, at);
+        }
+        if (i > 0) tl.to(cards[i - 1], { opacity: 0.4, duration: 3.2, ease: 'none' }, at);
+        tl.to({}, { duration: 4 }, at + 6); /* hold — let the plate sit */
+      });
+
+      /* closing beat as the pin releases */
+      var endAt = cards.length * COURSE;
+      tl.to(cards, { opacity: 0.12, duration: 4, ease: 'none' }, endAt)
+        .to(nums[nums.length - 1], { opacity: 0, y: -26, duration: 3, ease: 'power2.in' }, endAt)
+        .to(closing, { opacity: 1, y: 0, duration: 5, ease: 'power3.out' }, endAt + 2)
+        .to({}, { duration: 5 }, endAt + 7);
+    } else {
+      /* mobile: static grid (CSS default) — reveal cards as they enter */
+      gsap.utils.toArray('.course-card').forEach(function(card){
+        gsap.fromTo(card, { y: 40, opacity: 0 }, {
+          y: 0, opacity: 1, duration: 0.9, ease: 'power3.out',
+          scrollTrigger: { trigger: card, start: 'top 88%', once: true }
+        });
+      });
+      gsap.fromTo('.comp-closing', { y: 30, opacity: 0 }, {
+        y: 0, opacity: 1, duration: 1.0, ease: 'power3.out',
+        scrollTrigger: { trigger: '.comp-closing', start: 'top 88%', once: true }
+      });
+    }
+
+    /* =====================================================
+       THE RETURN — horizontal act (desktop only)
+       ===================================================== */
+    var ret = document.getElementById('return');
+    if (c.desktop){
+      ret.classList.add('is-horizontal');
+      cleanups.push(function(){ ret.classList.remove('is-horizontal'); });
+      var track = ret.querySelector('.return-track');
+      var dist = function(){ return Math.max(0, track.scrollWidth - window.innerWidth); };
+      gsap.to(track, {
+        x: function(){ return -dist(); },
+        ease: 'none',
+        scrollTrigger: {
+          trigger: ret.querySelector('.return-pin'),
+          start: 'top top',
+          end: function(){ return '+=' + dist(); },
+          pin: true,
+          scrub: true,
+          invalidateOnRefresh: true,
+          anticipatePin: 1
+        }
+      });
+    } else {
+      gsap.utils.toArray('.return-frame').forEach(function(f){
+        gsap.fromTo(f, { y: 40, opacity: 0 }, {
+          y: 0, opacity: 1, duration: 0.9, ease: 'power3.out',
+          scrollTrigger: { trigger: f, start: 'top 88%', once: true }
+        });
+      });
+    }
+
+    /* ----- magnetic CTA (pointer: fine only) ----- */
+    if (c.fine){
+      gsap.utils.toArray('.magnetic').forEach(function(btn){
+        var move = function(e){
+          var r = btn.getBoundingClientRect();
+          gsap.to(btn, {
+            x: (e.clientX - r.left - r.width / 2) * 0.28,
+            y: (e.clientY - r.top - r.height / 2) * 0.28,
+            duration: 0.4, ease: 'power3.out'
+          });
+        };
+        var leave = function(){
+          gsap.to(btn, { x: 0, y: 0, duration: 0.7, ease: 'elastic.out(1, 0.45)' });
+        };
+        btn.addEventListener('mousemove', move);
+        btn.addEventListener('mouseleave', leave);
+        cleanups.push(function(){
+          btn.removeEventListener('mousemove', move);
+          btn.removeEventListener('mouseleave', leave);
+        });
+      });
+    }
+
+    ScrollTrigger.refresh();
+
+    return function(){ cleanups.forEach(function(fn){ fn(); }); };
+  });
+})();
+</script>
+<script src="assets/pf-demo-watermark.js"
+        data-company="The Practice Factor"
+        data-tag="Demo / Concept"
+        data-phone="+16263863157"
+        data-phone-display="(626) 386-3157"></script>
+</body>
+</html>
